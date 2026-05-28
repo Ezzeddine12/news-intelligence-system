@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+scikit-learn
+nltk
+transformers
+sentence-transformers
+torch
+streamlit
+matplotlib
+seaborn
